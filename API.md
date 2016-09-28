@@ -29,12 +29,12 @@ error in a string.
 * **url** `/api/users/signup`
 * **verb** POST
 * **input**
-  ```javascript
-        {
-          "email": String,
-          "password": String
-        }
-  ```
+ ```javascript
+       {
+         "email": String,
+         "password": String
+       }
+ ```
 * **output**
  * on **success**
   ```javascript
