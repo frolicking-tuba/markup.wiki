@@ -246,8 +246,11 @@ get a list of user's keys
  * on **success**
   ```javascript
         [
-          String,
-          String...
+          {
+            "name": String (Optional),
+            "apiKey": String,
+            "endpoint": String
+          }...
         ]
 
   ```
