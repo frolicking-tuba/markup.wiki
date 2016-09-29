@@ -132,7 +132,7 @@ get a list of the current user's integrations
   ```
 * **auth** SESSION
 
-### github
+### github go to auth
 
 redirects the user to the correct github url to start authorization
 
@@ -145,6 +145,62 @@ redirects the user to the correct github url to start authorization
 * **output**
   ```javascript
         STATUS CODE 302
+  ```
+* **auth** SESSION
+
+### github repos
+
+list all repos of the currently logged in user
+
+* **url** `/api/integrations/github/repos`
+* **verb** GET
+* **input**
+  ```javascript
+        EMPTY
+  ```
+* **output**
+ * on success
+  ```javascript
+        STATUS CODE 200
+        [
+          String
+        ]
+  ```
+ * on error
+  ```javascript
+        STATUS CODE 400
+        {
+          "error": String
+        }
+  ```
+* **auth** SESSION
+
+### github set repo
+
+set the users github repo to post issues to
+
+* **url** `/api/integrations/github/repos`
+* **verb** POST
+* **input**
+  ```javascript
+        {
+          "name": String
+        }
+  ```
+* **output**
+ * on success
+  ```javascript
+        STATUS CODE 200
+        {
+          "error": null
+        }
+  ```
+ * on error
+  ```javascript
+        STATUS CODE 400
+        {
+          "error": String
+        }
   ```
 * **auth** SESSION
 
