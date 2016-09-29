@@ -18,6 +18,27 @@
 
 ## users
 
+### signedin
+
+check if a user is signed in
+
+* **url** `/api/users/signedin`
+* **verb** GET
+* **input**
+ * 
+ ```javascript
+       EMPTY
+ ```
+* **output**
+ * 
+  ```javascript
+        STATUS CODE 200
+        {
+          "signedin": Boolean
+        }
+  ```
+* **auth** NONE
+
 ### signup
 
 create a user given an email and password.  
